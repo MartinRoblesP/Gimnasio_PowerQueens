@@ -1,0 +1,157 @@
+/*Pantalla de bienvenida*/
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+}
+#LogoGym{
+    width: 80%;
+    max-width: 320px;
+    height:auto;
+    display:block;
+}
+
+/*pantalla de registro*/
+#datos_usuario label{
+    color:white;
+    font-size: 20px;
+    margin-bottom: 8px;
+    font-family: sans-serif;
+}
+.registro-clientes{
+    display:flex;
+    flex-wrap:wrap;
+    flex-direction: column;
+    justify-content:center;
+    height: 100vh;
+    width: 100vw;
+}
+#logo_menor{
+    margin:auto;
+    display:block;
+}
+#datos_usuario input{
+    background-color: #E0E0E0; 
+    border: none;
+    border-radius: 12px;      
+    height: 45px;
+    padding: 0 16px;
+    font-size: 16px;
+}
+
+#datos_usuario div {
+    display: flex;
+    flex-direction: column; 
+    margin-bottom: 24px;   
+}
+
+#btn_Registrar{
+    border-radius: 99px;
+    max-width:165px;
+    height:50px;
+    background-color:#9C27B0;
+    color:white;
+    font-weight: bold;
+    margin:auto;
+    cursor:pointer;
+    display: block;
+}
+
+#btn_Registrar:active{
+    background-color: #5B147F;
+}
+/*tipo de pago*/
+#screen_Pago{
+    position:relative;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 80px
+}
+#tipo_de_pago{
+    display:flex;
+    flex-direction: column;
+    color:white;
+    font-size:20px;
+    font-family: sans-serif;
+    gap:20.8px;
+}
+#tipo_de_pago button{
+    border-radius: 99px;
+    background-color:#9C27B0;
+    cursor:pointer;
+    color:white;
+    width:165px;
+    height:50px;
+    font-weight:bold;
+    font-size:20px;
+    margin:auto;
+    margin-bottom:32px;
+}
+
+#tipo_de_pago button:active{
+    background-color: #5B147F;
+}
+
+#btn_Atras{
+    position:absolute;
+    top: 20px;      
+    left: 20px;
+    background-color:#9C27B0;
+    color:white;
+    font-weight:bolder;
+    font-size:40px;
+    width:58px;
+    height:58px;
+    border-radius:99px;
+    margin-top:17px;
+    margin-left:20px;
+    align-self:flex-start;
+}
+#btn_Atras:active{
+    background-color: #5B147F;
+}
+.boton-opcion {
+    background-color: #9C27B0;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/*pantalla de confirmacion de reserva*/
+#ConfirmacionReservacion{
+    color:White;
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    max-width:343px;
+    width: 90vw;
+}
+#ConfirmacionReservacion img{
+    margin:auto;
+}
+#ConfirmacionReservacion h3{
+    font-size:32px;
+}
+#ConfirmacionReservacion h5{
+    font-size:16px;
+}
+/*paquete de matriculas*/
+.tarjeta{
+    display:flex;
+    justify-content: center;
+    border-radius: 99px;
+}
+.imagen-paquete {
+    width: 300px;
+    border-radius: 99px;
+    object-fit: cover;
+}
