@@ -1,2 +1,2 @@
 # Gimnasio_PowerQueens
-UI responsive para la app del gimnasio PowerQueens
+Es una aplicación web para el registro de clientes y la gestión de reservas de un gimnasio. Permite registrar datos personales y de contacto, verificar si un correo ya se encuentra registrado, seleccionar opciones de reserva con duración de 1 o 2 horas y visualizar paquetes de matrícula con modalidades de asistencia diaria e interdiaria. Por el momento el almacenamiento de información de los usuarios es mediante LocalStorage, pero pronto se conectara a una base de datos en la nube.
