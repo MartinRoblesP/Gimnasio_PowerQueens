@@ -24,6 +24,7 @@ Es una aplicación web para el registro de clientes y la gestión de reservas de
 - JavaScript
 - LocalStorage
 - GitHub
+- Figma
 
 ## Tipo de Proyecto
 
